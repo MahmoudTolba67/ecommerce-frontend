@@ -1,0 +1,15 @@
+
+<section class="auto-slider">
+  <div class="slider-track">
+    @for (category of categorys; track category) {
+      <div class="slide">
+      <img [src]="staticURL + '/' + category.imgUrl" alt="{{ category.name }}" /> 
+         <a [routerLink]="['/subcategoryofcat',category._id]"><h4>{{ category.name }}</h4></a> 
+        <p>{{ category.desc }}</p>
+        <p>a</p>
+      </div>
+    }
+  </div>
+
+</section>
+

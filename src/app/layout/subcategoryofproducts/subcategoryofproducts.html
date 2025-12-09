@@ -1,0 +1,9 @@
+<section class="prduct-section">
+  @for (prduct of prducts; track prduct) {
+    <div class="prduct-card">
+      <img [src]="staticURL + '/' + prduct.imgUrl" [alt]="prduct.name" />
+      <h4>{{ prduct.name }}</h4>
+      <p>{{ prduct.desc }}</p>
+    </div>
+  } 
+</section>

@@ -1,0 +1,57 @@
+.form-title {
+  font-family: Arial;
+  color: #131921;
+  margin-bottom: 20px;
+}
+
+.admin-form {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: Arial;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-form label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #131921;
+}
+
+.admin-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.admin-form input:focus {
+  border-color: #f3a847;
+  box-shadow: 0 0 4px rgba(243,168,71,0.6);
+}
+
+.admin-form button {
+  background: #febd69;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.admin-form button:hover {
+  background: #f3a847;
+}
+
+@media (max-width: 480px) {
+  .admin-form {
+    width: 100%;
+  }
+}

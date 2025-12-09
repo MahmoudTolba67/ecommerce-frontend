@@ -1,0 +1,9 @@
+<section class="subcategory-section">
+  @for (subcategory of subcategorys; track subcategory) {
+    <div class="subcategory-card">
+      <img [src]="staticURL + '/' + subcategory.imgUrl" [alt]="subcategory.name" />
+      <h4>{{ subcategory.name }}</h4>
+      <p>{{ subcategory.desc }}</p>
+    </div>
+  } 
+</section>

@@ -1,0 +1,15 @@
+<app-category></app-category>
+
+<section class="products-grid">
+  @for (product of products; track product) {
+    <div class="product-card">
+      <img [src]="staticURL + '/' + product.imgUrl" [alt]="product.name" />
+      <h4>{{ product.name }}</h4>
+      <p class="price">{{ product.price }}$</p>
+      <button>Add to Cart</button>
+    </div>
+  }
+</section>
+
+
+

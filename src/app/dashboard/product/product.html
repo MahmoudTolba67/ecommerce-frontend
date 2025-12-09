@@ -1,0 +1,11 @@
+<h1>Add New Product</h1>
+<form (ngSubmit) = "onSubmit()" [formGroup] = "myForm">
+    Name: <input type="text" formControlName="name"><br>
+    Desc:<input type="text" formControlName="desc"><br>
+    Price: <input type="text" formControlName="price"><br>
+    Sub Category: <input type="text" formControlName="subCategory"><br>
+    Category: <input type="text" formControlName="category"><br>
+    Slug: <input type="text" formControlName="slug"><br>
+    Image: <input (change)="onFileChange($event)" type="file"><br>
+    <button>Add</button>
+</form>

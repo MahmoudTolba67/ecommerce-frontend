@@ -1,0 +1,40 @@
+
+
+  <!-- <div class="products-grid">
+    <div class="product-card" *ngFor="let subCategory of ">
+      <div class="img-wrapper">
+        <img class="product-img" [src]="staticURL + '/Product/' + product.imgURL" alt="{{ product.name }}">
+      </div>
+      <div class="info">
+        <h3>{{ product.name }}</h3>
+        <p class="price">{{ product.price }} EGP</p>
+      </div>
+      <div class="actions">
+        <a class="btn details-btn" [routerLink]="'/product/' + product.slug">Details</a>
+        <button class="btn cart-btn" (click)="addToCart(product)">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+</div> -->
+
+<section class="subcategory-section">
+  @for (subcategory of subCategories; track subcategory) {
+    <div class="subcategory-card">
+      <img [src]="staticURL + '/' + subcategory.imgUrl" [alt]="subcategory.name" />
+               <a [routerLink]="['/productsofsubcatategory',subcategory._id]"><h4>{{ subcategory.name }}</h4></a> 
+
+      <p>{{ subcategory.desc }}</p>
+    </div>
+  } 
+</section>
+
+<!-- @for(product of products;track product){
+<div>
+  <img [src]="staticURL + '/Product/' + product.imgURL" alt="">
+  <h3>{{product.name}}</h3>
+  <p>Price: {{product.price}}</p>
+  <a [routerLink]="'/product/' + product.slug">More Details</a>
+</div>
+} -->
