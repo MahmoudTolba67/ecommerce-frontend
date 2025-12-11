@@ -5,5 +5,15 @@
     Image: <input (change)="onFileChange($event)" type="file"><br>
     <button>Add</button>
 </form> 
+  <div class="slider-track">
+    @for (category of categorys; track category) {
+      <div class="slide">
+      <img [src]="staticURL + '/' + category.imgUrl" alt="{{ category.name }}" /> 
+         ><h4>{{ category.name }}</h4>
+        <p>{{ category.desc }}</p>
+        <p>a</p>
+      </div>
+    }
+  </div>
 
 
